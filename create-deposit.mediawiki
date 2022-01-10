@@ -1,0 +1,56 @@
+[[Home]] - [[Command reference|Top]]<br>
+
+RECM require a deposit. A PostgreSQL database is used fo this purpose. The deposit maintain backup retention, restore point and history for all your registered PostgreSQL databases.
+
+A deposit is mandatory.
+The 'create deposit' command create objects within the specified database.  
+Be careful, the database content will be erased. It is recommended to use a dedicated database for this purpose.  The command will create the database.
+
+== Option/Qualifier ==
+<blockquote>
+{|
+|
+/usr="..."
+|
+User that will be created. This will be the owner of the deposit.
+|-
+|
+/pwd="..."		
+|
+User password
+|-
+|/db="..."
+|
+Database to create(or reuse)
+|-
+|
+/force
+|
+Force deletion of database to have a  fresh installation.
+|-
+|
+/verbose
+|
+Enable more details.
+|}
+</blockquote>
+== Description ==
+
+The best way to create a deposit is to use a dedicated database on a PostgreSQL engine.<br>
+Requirements : <br>
+* Choose a PostgreSQL database greater or equal to version 12.
+* Use a database name that help you to remember it's usage.
+* Don't use a database for an other usage
+* Need around 10MB per registered PostgreSQL engine, depending on the retention
+
+== Example ==
+<pre class="brush:bash">
+RECM> connect cluster /host=192.168.1.62/port=5432/usr=postgres/pwd=########/db=postgres;  
+recm-inf: Connected to cluster 'CLU12'
+
+RECM> create deposit /usr="d1"/pwd=########/db=recm_db2; 
+...................
+recm-inf: Deposit 'CLU12' created.
+
+RECM> 
+</pre>
