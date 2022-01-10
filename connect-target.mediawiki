@@ -1,0 +1,24 @@
+[[Home]] - [[Command reference|Top]]<br>
+
+Once your cluster is registered into a DEPOSIT, you can connect by simply giving the name of the cluster.  RECM will connect to both the cluster and the deposit.<br>
+(This is equivalent to the command line option '-t').
+
+== Option/Qualifier ==
+<blockquote>
+{|
+|
+/name="..."	
+|
+CLUSTER name to connect to. The registered DEPOSIT will be connected too.
+|}
+</blockquote>
+
+== Example ==
+
+<pre class="brush:bash">
+RECM> connect target /name=CLU12 
+recm-inf: Connected to cluster 'CLU12'
+recm-inf: Registered to '(null)' (CID=1)
+
+RECM>  
+</pre>
