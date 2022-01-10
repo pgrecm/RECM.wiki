@@ -18,11 +18,11 @@ __NOTOC__
 |
 * [[clrscr|clrscr]]
 |
-* connect cluster
+* [[connect cluster|connect cluster]]
 |
-* connect target
+* [[connect target|connect target]]
 |
-* connect deposit
+* [[connect deposit|connect deposit]]
 |
 * create deposit
 |
