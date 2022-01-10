@@ -1,3 +1,5 @@
+[[Home]] - [[Command reference|Top]]<br>
+
 Clear the screen.
 
 == Option/Qualifier ==
