@@ -1,0 +1,62 @@
+[[Home]] - [[Command reference|Top]]<br>
+
+Connect to a PostgreSQL deposit.  If you are already connected, the previous connection is automatically close.
+(See also command 'connect target' )
+
+== Option/Qualifier ==
+<blockquote>
+{|
+|
+/host="..."	
+|
+Hostname or host IP to connect to.
+|-
+|
+/port=nnn
+|
+PostgresSQL listen port number
+|-
+|
+/usr="..."
+|
+User to connect to (must be SUPERUSER)
+|-
+|
+/pwd="..."
+|
+Password associated
+|-
+|
+/db="..."
+|
+Deposit Database name.
+|}
+Or
+{|
+|
+/name="..."	
+|
+DEPOSIT name to connect to.
+|}
+</blockquote>
+
+== Requirement ==
+The PostgreSQL configuration parameter 'cluster_name' must be set. 
+
+== Example ==
+<pre class="brush:bash">
+RECM> connect deposit /host=192.168.1.62/port=5555/usr=recmadm/pwd=########/db=recm_db;
+recm-inf: Connected to deposit 'REPO12'
+
+RECM>  
+ 
+</pre>
+
+''' if you already connect to the DEPOSIT, you can use the quicker way to connect to as follow 
+
+<pre class="brush:bash">
+RECM> connect deposit /name="REPO12" 
+recm-inf: Connected to deposit 'REPO12'
+
+RECM>  
+</pre>
