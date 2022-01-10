@@ -1,6 +1,7 @@
 [[Home]]<br>
 
-It is recommanded to use RECM with the same user as the cluster engine is running.  Try to avoid using root user (not recommended).
+It is recommanded to use RECM with the same user as the cluster engine is running.<br>
+Try to avoid using root user (not recommended).
 
 
 {|class="wikitable" style="color:black; background-color:#ffffcc;" cellpadding="10"
