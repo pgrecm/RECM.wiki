@@ -20,7 +20,7 @@ RECM is a Backup and Recovery tool for PostgreSQL databases.
 == Documentation ==
 * [[Command Line Arguments|Command Line Arguments]]
 * [[Command reference]]
-* [[Dictionary|Keywords definition]]
+* [[glossary|Glossary - Keywords definition]]
 
 == Support ==
 RECM is completely free and open source under GPLV3. Bug Reports are taken seriously and will be taken into account as quick as possible.
