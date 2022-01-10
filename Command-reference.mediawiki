@@ -3,7 +3,7 @@ __NOTOC__
 |
 '''B'''
 |
-* backup config
+* [[backup config|backup config]]
 |
 * backup full
 |
