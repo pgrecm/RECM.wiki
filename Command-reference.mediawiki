@@ -16,7 +16,7 @@ __NOTOC__
 |
 '''C'''
 |
-* clrscr
+* [[clrscr|clrscr]]
 |
 * connect cluster
 |
