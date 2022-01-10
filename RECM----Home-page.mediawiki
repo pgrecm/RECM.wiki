@@ -1,5 +1,4 @@
 __NOTOC__
-= RECM =
 
 == Introduction ==
 RECM is a Backup and Recovery tool for PostgreSQL databases. 
