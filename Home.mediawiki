@@ -1,9 +1,7 @@
 = RECM =
 
 == Introduction ==
-<blockquote>
 RECM is a Backup and Recovery tool for PostgreSQL databases. 
-<blockquote>
 
 == Features ==
 * Maintain backup (Retention policy)
@@ -17,4 +15,10 @@ RECM is a Backup and Recovery tool for PostgreSQL databases.
 * Compress backups (using [[https://libzip.org/|libzip]])
 * WAL backups.
 * WAL verification (GAP detection)
+* Compatible with PostgreSQL Version 12 minimum.
 
+== Documentation ==
+* Command line reference (PDF format)
+
+== Support ==
+RECM is completely free and open source under GPLV3. Bug Reports are taken seriously and will be taken into account as quick as possible.
