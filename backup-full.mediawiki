@@ -42,7 +42,7 @@ Change log details.
 Invoke 'verify backup' command after the backup process.
 |-
 |
-/tag		
+/tag="..."		
 |
 Change default TAG.
 |-
