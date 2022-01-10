@@ -20,9 +20,9 @@ __NOTOC__
 |
 * [[connect cluster|connect cluster]]
 |
-* [[connect target|connect target]]
-|
 * [[connect deposit|connect deposit]]
+|
+* [[connect target|connect target]]
 |
 * create deposit
 |
