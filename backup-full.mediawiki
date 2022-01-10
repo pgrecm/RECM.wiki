@@ -55,7 +55,7 @@ Invoke a 'backup wal' command after the FULL backup. <br>The backup ID will be d
 
 == Example ==
 <pre class="brush:bash">
-backup full/wal/verify/cleanup 
+CLU12> backup full/wal/verify/cleanup 
 recm-inf: Backup UID : 000161dc26590aeb6ce8
 recm-inf: Total pieces ......... : 13      
 recm-inf: Total files backuped.. : 2480    
@@ -72,7 +72,6 @@ recm-inf: Verifying backups of cluster 'CLU12'
 recm-inf: Verifying WAL sequence
 recm-wrn(d204): GAP between '000000230000001A00000095' and '000000230000001A00000097'. (AVAILABLE backup). Verify and Launch a FULL backup if necessary.
 recm-inf: Backup piece(s) state changed : 18 AVAILABLE, 7 OBSOLETE, 0 INCOMPLETE.
+
 CLU12> 
-
-
 </pre>
