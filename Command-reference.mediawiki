@@ -5,7 +5,7 @@ __NOTOC__
 |
 * [[backup config|backup config]]
 |
-* backup full
+* [[backup full|backup full]]
 |
 * backup meta
 |
