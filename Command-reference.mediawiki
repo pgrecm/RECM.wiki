@@ -9,7 +9,7 @@ __NOTOC__
 |
 * [[backup meta|backup meta]]
 |
-* backup wal
+* [[backup wal|backup wal]]
 |}
 
 {|
