@@ -8,7 +8,7 @@ Perform a FULL online backup of the whole PGDATA directory.  The command use Pos
 {|
 | /cleanup		
 |
-Invoke 'delete backup/obsolete' after the backup process.  Usually used with '/verify' option.
+Invoke 'delete backup/obsolete' after the backup process.<br>Usually used with '/verify' option.
 |-
 |
 /lock		
@@ -18,7 +18,7 @@ Exlude backup from the default policy (keep forever).
 |
 /exclusive	
 |
-create an EXCLUSIVE backup.
+create an EXCLUSIVE backup.<br>
 PostgreSQL:[https://www.postgresql.org/docs/13/continuous-archiving.html The non-exclusive method is recommended and the exclusive one is deprecated and will eventually be removed.]
 |-
 |
@@ -49,7 +49,7 @@ Change default TAG.
 |
 /wal		
 |
-Invoke a 'backup wal' command after the FULL backup. The backup ID will be different, but the TAG will remain the same.
+Invoke a 'backup wal' command after the FULL backup. <br>The backup ID will be different, but the TAG will remain the same.
 |}
 </blockquote>
 
