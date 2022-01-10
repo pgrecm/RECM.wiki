@@ -1,0 +1,18 @@
+'''Dictionary - Important keywords and explanation.'''
+
+{|
+|- style="width:30%;"
+|
+UID
+|
+The UID is the Unique IDentifier of each backup.<br>
+The UID is composed into two distinct part : <br>
+* Cluster Identifier(CID)
+* Backup sequence number based on the date and time.  That means this number is increasing all the time.
+|- style="width:30%;"
+|
+CID
+|  
+Cluster IDentifier. This is a unique number allocated to a specified PostgreSQL instance.  It is important to keep this ID always assigned to the same cluster, because the Backup UID contain this ID.
+|}
+ 
