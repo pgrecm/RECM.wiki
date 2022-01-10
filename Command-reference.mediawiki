@@ -1,0 +1,107 @@
+__NOTOC__
+= Command reference =
+
+{|
+|
+'''B'''
+|
+* backup config
+|
+* backup full
+|
+* backup meta
+|
+* backup wal
+|}
+
+{|
+|
+'''C'''
+|
+* clrscr
+|
+* connect cluster
+|
+* connect target
+|
+* connect deposit
+|
+* create deposit
+|
+* create restore point 
+|}
+{|
+|
+'''D'''
+|
+* delete backup
+|
+* delete cluster
+|
+* delete restore point
+|
+* disconnect cluster
+|
+* disconnect deposit
+|
+* duplicate full
+|
+* duplicate partial
+|}
+{|
+|
+'''E'''
+|
+* exit
+|}
+{|
+|
+'''H'''
+|
+* history
+|}
+{|
+|
+'''L'''
+|
+* list backup
+|
+* list clusters
+|
+* list restore point
+|
+* list wal
+|}
+{|
+|
+'''M'''
+|
+* modify backup
+|
+* modify cluster
+|}
+{|
+|
+'''Q'''
+|
+* quit
+|}
+{|
+|
+'''R'''
+|
+* register cluster
+|
+* register files
+|
+* restore config
+|
+* restore meta
+|
+* restore full
+|
+* restore partial
+|
+* restore wal
+|}
+
