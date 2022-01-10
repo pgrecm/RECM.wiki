@@ -12,7 +12,7 @@ RECM is a Backup and Recovery tool for PostgreSQL databases.
 * Allow partial restore to recover databases, schemas or even tables level for quicker restoration.
 * Exclude indexes from backups, to reduce the backup size
 * Automatically rebuild indexes after a restore/duplicate
-* Compress backups (using [[https://libzip.org/|libzip]])
+* Compress backups (using [https://libzip.org/ libzip])
 * WAL backups.
 * WAL verification (GAP detection)
 * Compatible with PostgreSQL Version 12 minimum.
