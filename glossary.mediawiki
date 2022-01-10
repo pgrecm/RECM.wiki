@@ -1,6 +1,6 @@
 [[Home]]
 
-'''Dictionary - Important keywords and explanation.'''
+'''Glossary- Important keywords and explanation.'''
 
 {|
 |- style="width:30%;"
