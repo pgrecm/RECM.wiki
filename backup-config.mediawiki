@@ -1,4 +1,4 @@
-[[Command reference|Top]] - [[Home]]<br>
+[[Home]] - [[Command reference|Top]]<br>
 
 Perform a backup of all the configuration files.  Configuration files are already part of any FULL backup.  But, this backup of configuration files have it's own retention 
 
