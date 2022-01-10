@@ -5,12 +5,12 @@
 {|
 |- style="width:30%;"
 |
-AVAILABLE
+#AVAILABLE
 |  
 When the status of a backup is 'AVAILABLE', that means that the backup is valid and can be used for a restore/duplicate.<br>
 |- style="width:30%;"
 |
-CID
+#CID
 |  
 Cluster IDentifier. This is a unique number allocated to a specified PostgreSQL instance.  It is important to keep this ID always assigned to the same cluster, because the Backup UID contain this ID.
 |- style="width:30%;"
