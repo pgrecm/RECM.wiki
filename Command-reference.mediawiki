@@ -24,7 +24,7 @@ __NOTOC__
 |
 * [[connect target|connect target]]
 |
-* create deposit
+* [[create deposit|create deposit]]
 |
 * create restore point 
 |}
