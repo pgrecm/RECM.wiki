@@ -1,0 +1,24 @@
+= Command Line Arguments =
+
+{|class="wikitable" style="color:black; background-color:#ffffcc;" cellpadding="10"
+! argument
+! Description
+|-
+|style="color:green;text-align:left;"| -c, -command=”...”
+| Execute one or more commands, separeted by a semi-colon, than exit
+|-
+|style="color:green;text-align:left;"| -v, -verbose        
+| Verbose mode
+|-
+|style="color:green;text-align:left;"| -t, --target=”...”  
+| Use a predefined cluster. It connect the cluster and it's deposit
+|-
+|style="color:green;text-align:left;"| -d, --deposit=”...” 
+| Use a predefined Deposit only
+|-
+|style="color:green;text-align:left;"| -V, --version       
+| Display RECM version , and exit
+|-
+|style="color:green;text-align:left;"| -h, --help           
+| Display a short help usage.
+|}
