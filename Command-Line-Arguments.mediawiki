@@ -1,4 +1,3 @@
-= Command Line Arguments =
 
 {|class="wikitable" style="color:black; background-color:#ffffcc;" cellpadding="10"
 ! argument
