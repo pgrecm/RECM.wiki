@@ -1,0 +1,20 @@
+= RECM =
+
+== Introduction ==
+<blockquote>
+RECM is a Backup and Recovery tool for PostgreSQL databases. 
+<blockquote>
+
+== Features ==
+* Maintain backup (Retention policy)
+* Online Backup using PostgreSQL native functions
+* Point in time Recovery (By date, LSN, restore points)
+* Manage your backup’s retention using a database as a repository called ‘deposit’
+* Manage restore points
+* Allow partial restore to recover databases, schemas or even tables level for quicker restoration.
+* Exclude indexes from backups, to reduce the backup size
+* Automatically rebuild indexes after a restore/duplicate
+* Compress backups (using [[https://libzip.org/|libzip]])
+* WAL backups.
+* WAL verification (GAP detection)
+
