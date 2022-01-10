@@ -7,7 +7,7 @@ __NOTOC__
 |
 * [[backup full|backup full]]
 |
-* backup meta
+* [[backup meta|backup meta]]
 |
 * backup wal
 |}
