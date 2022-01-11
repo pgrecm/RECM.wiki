@@ -34,7 +34,7 @@ __NOTOC__
 |
 * [[delete backup|delete backup]]
 |
-* delete cluster
+* [[delete cluster|delete cluster]]
 |
 * delete restore point
 |
