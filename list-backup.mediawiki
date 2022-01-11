@@ -1,4 +1,4 @@
-[[Home]] - [[Top]]
+[[Home]] - [[Command reference|Top]]<br>
 
 This command display a list of all created backups. By default, the backup of the current connected cluster is listed. <br>
 By adding a qualifier/option, you may filter the backups to display.
