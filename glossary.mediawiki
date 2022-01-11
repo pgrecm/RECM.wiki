@@ -10,24 +10,24 @@
 When the status of a backup is 'AVAILABLE', that means that the backup is valid and can be used for a restore/duplicate.<br>
 |- style="width:30%;"
 |
-CID
+===CID===
 |  
 Cluster IDentifier. This is a unique number allocated to a specified PostgreSQL instance.  It is important to keep this ID always assigned to the same cluster, because the Backup UID contain this ID.
 |- style="width:30%;"
 |
-INCOMPLETE
+===INCOMPLETE===
 |  
 When the status of a backup is 'INCOMPLETE', that means that some (or all) backup piece are missing.<br>
 An INCOMPLETE backup cannot be used for a restore.
 |- style="width:30%;"
 |
-OBSOLETE
+===OBSOLETE===
 |  
 When the status of a backup is 'OBSOLETE', that means that the backup as reached the retention limit. This state is depending on the configuration qualifiers '/full', '/meta' and '/cfg' in the 'modify cluster' command.<br>
 An OBSOLETE backup cannot be used for a restore.
 |- style="width:30%;"
 |
-UID
+===UID===
 |
 The UID is the Unique IDentifier of each backup.<br>
 The UID is composed into two distinct part : <br>
