@@ -26,14 +26,18 @@ If the restore point was a 'Permanent' one, you may have to run 'verify backup' 
 
 == Example ==
 <pre class="brush:bash">
-RECM> create restore point /permanent /name="BEFORE_CHANGES" 
-
 RECM> list restore point 
 List restore point of cluster 'CLU12' (CID=1)
 Name                 Date                 Type       LSN             TL     WALfile
 -------------------- -------------------- ---------- --------------- ------ ------------------------
 before_changes       2022-01-11 16:43:29  PERMANENT  1D/860000C8     35     000000230000001D00000086 (AVAILABLE)
 
+RECM> delete restore point /name=before_changes 
+
+RECM> list restore point 
+List restore point of cluster 'CLU12' (CID=1)
+
 RECM>  
+ 
 
 </pre>
