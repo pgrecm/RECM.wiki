@@ -40,15 +40,15 @@ __NOTOC__
 |
 * [[delete restore point|delete restore point]]
 |
-* disconnect cluster
+* [[disconnect cluster|disconnect cluster]]
 |-
 |
 |
-* disconnect deposit
+* [[disconnect deposit|disconnect deposit]]
 |
-* duplicate full
+* [[duplicate|duplicate full]]
 |
-* duplicate partial
+* [[duplicate|duplicate partial]]
 |}
 {|
 |
