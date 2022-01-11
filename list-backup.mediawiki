@@ -77,7 +77,7 @@ By adding a qualifier/option, you may filter the backups to display.
 (filter)List all backups after the date.
 |-
 |
-/cid="[[gloassary#CID|CID]]"
+/cid="[[glossary#CID|CID]]"
 |
 (filter)List backups from an other cluster by it's ID.
 |-
