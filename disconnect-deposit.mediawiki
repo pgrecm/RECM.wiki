@@ -1,0 +1,8 @@
+[[Home]] - [[Command reference|Top]]<br>
+
+This command close the current connected deposit.
+
+== Option/Qualifier ==
+<blockquote>
+	None.
+</blockquote>
