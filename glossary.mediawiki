@@ -5,7 +5,7 @@
 {|
 |- style="width:30%;"
 |
-#AVAILABLE
+AVAILABLE
 |  
 When the status of a backup is 'AVAILABLE', that means that the backup is valid and can be used for a restore/duplicate.<br>
 |- style="width:30%;"
