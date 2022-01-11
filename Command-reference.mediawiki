@@ -60,7 +60,7 @@ __NOTOC__
 |
 '''H'''
 |
-* history
+* [[history]]
 |}
 {|
 |
