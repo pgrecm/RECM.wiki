@@ -7,28 +7,28 @@ This command delete backups.  Usually, we delete '[[glossary|INCOMPLETE]]' or '[
 <blockquote>
 {|
 |
-/uid=[[glossary|UID]]<br>
+/uid=[[glossary#UID|UID]]<br>
 /uid=UID1,UID2,...
 |
-Delete one, or more backups, specified by the backup ID([[glossary|UID]]). This option don't take care of the status of the backup.
+Delete one, or more backups, specified by the backup ID([[glossary#UID|UID]]). This option don't take care of the status of the backup.
 Attention:<br>
-You can delete '[[glossary|AVAILABLE]]' backup.<br>
+You can delete '[[glossary#AVAILABLE|AVAILABLE]]' backup.<br>
 There is NO confirmation at all.<br>
 |-
 |
 /incomplete
 |
-Delete all '[[glossary|INCOMPLETE]]' state backups.
+Delete all '[[glossary#INCOMPLETE|INCOMPLETE]]' state backups.
 |-
 |
 /obsolete
 |
-Delete all '[[glossary|OBSOLETE]]' state backups.
+Delete all '[[glossary#OBSOLETE|OBSOLETE]]' state backups.
 |-
 |
 /failed
 |
-Delete all '[[glossary|FAILED]]' state backups.
+Delete all '[[glossary#FAILED|FAILED]]' state backups.
 |-
 |
 /noremove
@@ -58,7 +58,7 @@ Without one of the following options : '/incomplete','/obsolete','/failed',  the
 Remarks:<br>
 * You cannot delete backups of other cluster.
 * The command does not ask for confirmation to proceed.
-* The only way to delete 'active' backups is to use the qualifier  '/uid=[[glossary|UID]]'. 
+* The only way to delete 'active' backups is to use the qualifier  '/uid=[[glossary#UID|UID]]'. 
 
 
 == Example ==
