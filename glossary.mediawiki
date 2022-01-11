@@ -17,6 +17,12 @@ When the status of a backup is 'AVAILABLE', that means that the backup is valid 
 Cluster IDentifier. This is a unique number allocated to a specified PostgreSQL instance.  It is important to keep this ID always assigned to the same cluster, because the Backup UID contain this ID.
 |- style="width:30%;"
 |
+===FAILED===
+|  
+When the status of a backup is 'FAILED', that means that the backup process failed and dit not reach the end.<br>
+An FAILED willbe changed to INCOMPLETE after next 'verify backup' command.
+|- style="width:30%;"
+|
 ===INCOMPLETE===
 |  
 When the status of a backup is 'INCOMPLETE', that means that some (or all) backup piece are missing.<br>
