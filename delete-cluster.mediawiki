@@ -9,7 +9,7 @@ Options and qualifiers
 <blockquote>
 {|
 |
-/cid="[[glossary|CID]]"
+/cid="[[glossary#CID|CID]]"
 |ID of the cluster to delete.  The id can be found via the command 'list cluster'.
 |-
 |
