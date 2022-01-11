@@ -49,27 +49,7 @@ CID        State           Name                 IP              Description
 
 RECM> del cluster/cid=3/includefiles/verbose 
 recm-err(3004): Cluster 'CLU14' is enabled. Use '/force' option or disable first the cluster.
-RECM> del cluster/cid=3/includefiles/verbose/force 
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...failed (2 : No such file or directory)
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...Ok
-recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...Ok
+RECM> delete cluster/cid=3/includefiles/verbose/force 
 recm-inf: Deleting file '/media/pg_backups/000361d389280ae4e547_1_FULL.recm' ...Ok
 .........
 Cluster 'CLU14' deleted.
