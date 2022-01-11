@@ -23,6 +23,8 @@ __NOTOC__
 * [[connect deposit|connect deposit]]
 |
 * [[connect target|connect target]]
+|-
+|
 |
 * [[create deposit|create deposit]]
 |
@@ -39,6 +41,8 @@ __NOTOC__
 * [[delete restore point|delete restore point]]
 |
 * disconnect cluster
+|-
+|
 |
 * disconnect deposit
 |
@@ -50,7 +54,7 @@ __NOTOC__
 |
 '''E'''
 |
-* exit
+* [[exit|exit]]
 |}
 {|
 |
@@ -82,7 +86,7 @@ __NOTOC__
 |
 '''Q'''
 |
-* quit
+* [[exit|quit]]
 |}
 {|
 |
@@ -95,6 +99,8 @@ __NOTOC__
 * restore config
 |
 * restore meta
+|-
+|
 |
 * restore full
 |
