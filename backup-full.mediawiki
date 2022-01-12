@@ -1,6 +1,5 @@
 [[Home]] - [[Command reference|Top]]<br>
 
-
 Perform a FULL online backup of the whole PGDATA directory.  The command use PostgreSQL functions 'pg_start_backup()' and 'pg_stop_backup()'.
 
 == Option/Qualifier ==
@@ -52,6 +51,9 @@ Change default TAG.
 Invoke a 'backup wal' command after the FULL backup. <br>The backup ID will be different, but the TAG will remain the same.
 |}
 </blockquote>
+
+== Description ==
+Connection to a [[glossary#DEPOSIT|DEPOSIT]] is mandatory.<br>
 
 == Example ==
 <pre class="brush:bash">
