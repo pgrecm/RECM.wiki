@@ -1,6 +1,6 @@
 [[Home]] - [[Command reference|Top]]<br>
 
-Connect to a PostgreSQL deposit.  If you are already connected, the previous connection is automatically close.
+Connect to a PostgreSQL [[glossary#DEPOSIT|DEPOSIT]].  If you are already connected, the previous connection is automatically close.
 (See also command 'connect target' )
 
 == Option/Qualifier ==
@@ -29,14 +29,14 @@ Password associated
 |
 /db="..."
 |
-Deposit Database name.
+[[glossary#DEPOSIT|DEPOSIT]] Database name.
 |}
 Or
 {|
 |
 /name="..."	
 |
-DEPOSIT name to connect to.
+[[glossary#DEPOSIT|DEPOSIT]] name to connect to.
 |}
 </blockquote>
 
