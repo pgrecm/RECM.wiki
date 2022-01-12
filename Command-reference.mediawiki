@@ -70,7 +70,7 @@ __NOTOC__
 |
 * [[list clusters|list clusters]]
 |
-* list restore point
+* [[list restore point|list restore point]]
 |
 * list wal
 |}
