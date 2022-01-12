@@ -1,79 +1,100 @@
 __NOTOC__
+
+== B ==
 {|
-!'''B'''
-|
-* [[backup config|backup config]]
-|
-* [[backup full|backup full]]
-|
-* [[backup meta|backup meta]]
-|
-* [[backup wal|backup wal]]
+|-
+|[[backup config|backup config]]   
+|Create a backup of PostgreSQL configuration files 
+|-
+|[[backup full|backup full]]   
+|Create a backup of the Whole PostgreSQL (PGDATA folder)
+|-
+|[[backup meta|backup meta]]
+|Generate 'pg_dump' of all databases without data (metadata), and create a backup.
+|-
+|[[backup wal|backup wal]] 
+|Create a backup of WAL directory (not the '<PGDATA>/pg_wal' folder.
+|}
+
+== C ==
+{|
+|-
+|[[clrscr|clrscr]]
+|Clear the screen.
+|-
+|[[connect cluster|connect cluster]]
+|Connect to a Postgresql instance (Cluster).
+|-
+|[[connect deposit|connect deposit]]
+|Connect to a DEPOSIT.
+|-
+|[[connect target|connect target]]
+|Connect to a cluster and it's deposit. (Same as argument '-t')
+|-
+|[[create deposit|create deposit]]
+|Create a deposit on the currently connected cluster.
+|-
+|[[create restore point|create restore point]] 
+|Create a temporary or permanent restore point.
+|}
+
+== D ==
+{|
+|-
+|[[delete backup|delete backup]]
+|Delete backup from the deposit
+|-
+|[[delete cluster|delete cluster]]
+|Remove a cluster from the deposit.
+|-
+|[[delete restore point|delete restore point]]
+|Remove a restore point.
+|-
+|[[disconnect cluster|disconnect cluster]]
+|Disconnect currently connected cluster
+|-
+|[[disconnect deposit|disconnect deposit]]
+|Disconnect current deposit.
+|-
+|[[duplicate|duplicate full]]
+|Create a new PostgreSQL instance from a backup
+|-
+|[[duplicate|duplicate partial]]
+|Create a new PostgreSQL instance from a backup. This can be a partial restore
+|}
+
+== E ==
+{|
+|-
+|[[exit|exit]]
+|Exit from RECM tool.
+|}
+
+== H ==
+{|
+|-
+|[[history]]
+|List all executed command
+|}
+
+== L ==
+{|
+|-
+|[[list backup|list backup]]
+| List all existing backup
+|-
+|[[list clusters|list clusters]]
+|List all registered clusters
+|-
+|[[list restore point|list restore point]]
+|List all restore point
+|-
+|[[list wal|list wal]]
+|List all WAL files backuped.
 |}
 
 {|
-|
-'''C'''
-|
-* [[clrscr|clrscr]]
-|
-* [[connect cluster|connect cluster]]
-|
-* [[connect deposit|connect deposit]]
-|
-* [[connect target|connect target]]
 |-
-|
-|
-* [[create deposit|create deposit]]
-|
-* [[create restore point|create restore point]] 
-|}
-{|
-|
-'''D'''
-|
-* [[delete backup|delete backup]]
-|
-* [[delete cluster|delete cluster]]
-|
-* [[delete restore point|delete restore point]]
-|
-* [[disconnect cluster|disconnect cluster]]
-|-
-|
-|
-* [[disconnect deposit|disconnect deposit]]
-|
-* [[duplicate|duplicate full]]
-|
-* [[duplicate|duplicate partial]]
-|}
-{|
-|
-'''E'''
-|
-* [[exit|exit]]
-|}
-{|
-|
-'''H'''
-|
-* [[history]]
-|}
-{|
-|
-'''L'''
-|
-* [[list backup|list backup]]
-|
-* [[list clusters|list clusters]]
-|
-* [[list restore point|list restore point]]
-|
-* list wal
-|}
-{|
 |
 '''M'''
 |
