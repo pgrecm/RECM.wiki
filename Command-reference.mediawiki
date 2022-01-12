@@ -68,7 +68,7 @@ __NOTOC__
 |
 * [[list backup|list backup]]
 |
-* list clusters
+* [[list clusters|list clusters]]
 |
 * list restore point
 |
