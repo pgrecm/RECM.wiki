@@ -17,6 +17,11 @@ When the status of a backup is 'AVAILABLE', that means that the backup is valid 
 Cluster IDentifier. This is a unique number allocated to a specified PostgreSQL instance.  It is important to keep this ID always assigned to the same cluster, because the Backup UID contain this ID.
 |- style="width:30%;"
 |
+===DEPOSIT===
+|  
+The DEPOSIT is a database where RECM store all backups informations. (It is comparable to the Oracle RMAN CATALOG. )
+|- style="width:30%;"
+|
 ===FAILED===
 |  
 When the status of a backup is 'FAILED', that means that the backup process failed and dit not reach the end.<br>
