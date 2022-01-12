@@ -5,9 +5,8 @@ This command restore WAL files onto the desired diretory.
 == Options/Qualfiers ==
 <blockquote>
 {|
-|
 |/verbose
-| Display more details.
+|Display more details.
 |-
 |/cid="[[glossary#CID|CID]]"
 |Restore WAL files from a different cluster.
@@ -30,7 +29,7 @@ This command restore WAL files onto the desired diretory.
 |/first="..."
 |Specify the FIRST WAL file , and it Will restore all the following files.(Can be used with '/last')
 |-
-|/last=<String>
+|/last="..."
 |Specify the LAST WAL file , and it Will restore all the WAL files until it reach the last one specified.(Can be used with '/first')
 |}
 </blockquote>
