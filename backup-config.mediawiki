@@ -18,6 +18,7 @@ Change default TAG of the backup
 </blockquote>
 
 == Description ==
+Connection to a [[glossary#DEPOSIT|DEPOSIT]] is mandatory.<br>
 Perform a backup of all the configuration files. Configuration backups are never used at restore time. The restore config must be initiated voluntarily.  A configuration backup contain the following list of files by default :
 * PostgreSQL.conf
 * PostgreSQL.auto.conf
