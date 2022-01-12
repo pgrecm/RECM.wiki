@@ -37,6 +37,9 @@ Change log details.
 |}
 </blockquote>
 
+== Description ==
+connection to a [[glossary#DEPOSIT|DEPOSIT]] is mandatory.
+
 == Example ==
 <pre class="brush:bash">
 CLU12> backup meta /verbose 
