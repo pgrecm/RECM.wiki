@@ -1,6 +1,6 @@
 [[Home]] - [[Command reference|Top]]<br>
 
-This command register backup files from a file system in the current DEPOSIT.
+This command register backup files from a file system in the current [[glossary#DEPOSIT|DEPOSIT]].
 
 == Options and qualifiers ==
 <blockquote>
@@ -24,7 +24,7 @@ This command register backup files from a file system in the current DEPOSIT.
 
 == Description ==
 
-This command register backup files from a file system in the current DEPOSIT. This command can be used when you create a new deposit, or when you need to move backup files to different location.
+This command register backup files from a file system in the current [[glossary#DEPOSIT|DEPOSIT]]. This command can be used when you create a new deposit, or when you need to move backup files to different location.
 The process does not take subdirectories into account.<br>
 The default directory used is the '/backupdir' parameter defined in cluster (show cluster/backupdir).<br>
 Registering files does not retreive 'tables' and 'indexes' informations. That means, backup done with '/noindex' will loose index informations for rebuild.
