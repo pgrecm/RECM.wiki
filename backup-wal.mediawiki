@@ -2,7 +2,7 @@
 
 Create a backup of all WAL files, and optionally remove WAL files from directory once backuped.
 
-== Option/Qualifier ==
+== Options/Qualifiers ==
 <blockquote>
 {|
 |
@@ -49,6 +49,9 @@ Change log details.
 |
 |}
 </blockquote>
+
+== Description ==
+connection to a [[glossary#DEPOSIT|DEPOSIT]] is mandatory.
 
 == Example ==
 <pre class="brush:bash">
