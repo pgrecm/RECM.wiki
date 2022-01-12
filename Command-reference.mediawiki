@@ -26,13 +26,13 @@ __NOTOC__
 |Connect to a Postgresql instance (Cluster).
 |-
 |[[connect deposit|connect deposit]]
-|Connect to a DEPOSIT.
+|Connect to a [[glossary#DEPOSIT|DEPOSIT]].
 |-
 |[[connect target|connect target]]
-|Connect to a cluster and it's deposit. (Same as argument '-t')
+|Connect to a cluster and it's [[glossary#DEPOSIT|deposit]]. (Same as argument '-t')
 |-
 |[[create deposit|create deposit]]
-|Create a deposit on the currently connected cluster.
+|Create a [[glossary#DEPOSIT|deposit]] on the currently connected cluster.
 |-
 |[[create restore point|create restore point]] 
 |Create a temporary or permanent restore point.
@@ -42,16 +42,16 @@ __NOTOC__
 {|
 |-
 |[[delete backup|delete backup]]
-|Delete backup from the deposit
+|Delete backup from the [[glossary#DEPOSIT|DEPOSIT]].
 |-
 |[[delete cluster|delete cluster]]
-|Remove a cluster from the deposit.
+|Remove a cluster from the [[glossary#DEPOSIT|DEPOSIT]].
 |-
 |[[delete restore point|delete restore point]]
 |Remove a restore point.
 |-
 |[[disconnect cluster|disconnect cluster]]
-|Disconnect currently connected cluster
+|Disconnect currently connected cluster.
 |-
 |[[disconnect deposit|disconnect deposit]]
 |Disconnect current deposit.
@@ -114,10 +114,10 @@ __NOTOC__
 {|
 {|-
 |[[register cluster]]
-|Register a cluster into current DEPOSIT.
+|Register a cluster into current [[glossary#DEPOSIT|DEPOSIT]].
 |-
 |[[register files]]
-|Register files in the DEPOSIT.
+|Register files in the [[glossary#DEPOSIT|DEPOSIT]].
 |-
 |[[restore config]]
 |Restore PostgreSQL configuration files.
