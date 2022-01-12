@@ -93,39 +93,45 @@ __NOTOC__
 |List all WAL files backuped.
 |}
 
+== M ==
 {|
 |-
-|
-'''M'''
-|
-* modify backup
-|
-* modify cluster
-|}
-{|
-|
-'''Q'''
-|
-* [[exit|quit]]
-|}
-{|
-|
-'''R'''
-|
-* register cluster
-|
-* register files
-|
-* restore config
-|
-* restore meta
+|[[modify backup]]
+|Modify backup properties.
 |-
-|
-|
-* restore full
-|
-* restore partial
-|
-* restore wal
+|[[modify cluster]]
+|Modify cluster properties.
+|}
+
+== Q ==
+{|
+|-
+[[exit|quit]]
+|Exit from RECM tool.
+|}
+
+== R ==
+{|
+{|-
+|[[register cluster]]
+|Register a cluster into current DEPOSIT.
+|-
+|[[register files]]
+|Register files in the DEPOSIT.
+|-
+|[[restore config]]
+|Restore PostgreSQL configuration files.
+|-
+|[[restore meta]]
+|Restore METADATA sql files.
+|-
+|[[duplicate|restore full]]
+|Restore a full cluster.
+|-
+|[[duplicate|restore partial]]
+|Restore a partial cluster.
+|-
+|[[restore wal]]
+|Restore WAL files.
 |}
 
