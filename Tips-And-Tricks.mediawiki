@@ -1,0 +1,104 @@
+= Quick command typing =
+<blockquote>
+Each command can be recognised, with a minimum of 3 characters, for quick typing...
+Minium keyword length is determined by the uniqueness of the command/Option/Qualifier.<br>
+<br>
+'''The command 'backup full /verbose' '''
+<blockquote>
+<pre>
+RECM> ba 
+recm-err(304): Too short. A command must contain at least 3 characters)
+recm-err(304): Invalid/Incomplete command 'ba'
+
+RECM> bac 
+recm-err(304): Ambiguous command 'bac'
+recm-inf: - 'backup config' (Launch backup of configuration files.)
+recm-inf: - 'backup full' (Launch backup FULL ofthe current connected cluster.)
+recm-inf: - 'backup wal' (Launch backup of WAL.)
+recm-inf: - 'backup meta' (Launch backup of METADATA. Use 'pg_dump' tool to generated sql dump files and create a backup set.)
+recm-err(304): Invalid/Incomplete command 'bac'
+
+RECM> backup full /verbose 
+</pre>
+</blockquote>
+
+'''Can be written quickly'''
+
+<blockquote>
+<pre>
+RECM> bac ful /ver 
+recm-err(104): Ambiguous Option/Qualifier '/ver'
+Choose between /verbose /verify 
+RECM>  
+</pre>
+</blockquote>
+
+'''Duplicate keyword have to be eliminated'''
+   
+<blockquote>
+<pre>
+RECM> back ful /verb 
+recm-inf: Starting backup at LSN 24/1C000028, WALfile '00000023000000240000001C'
+...
+recm-inf: Backup UID : 000161e13cdd1eac6ea8
+recm-inf: Total pieces ......... : 15      
+recm-inf: Total files backuped.. : 2812    
+recm-inf: Total Backup size .... : 172591171 (164 MB)
+recm-inf: Total bytes skipped... : 1363754  (1 MB)
+recm-inf: Total files skipped... : 17      
+NOTICE:  all required WAL segments have been archived
+recm-inf: Ending backup at '24/1C000138' (00000023000000240000001C) 
+RECM>  
+</pre>
+</blockquote>
+</blockquote>
+  
+=Exclude backup from retention=
+<blockquote>
+Sometime, you need may need to keep backups longer.
+
+<blockquote>
+<pre>
+RECM> backup full /wal /lock
+</pre>
+</blockquote>
+   
+or, for an existing backup
+   
+<blockquote>
+<pre>
+RECM> modify backup /lock /uid=000161e13cdd1eac6ea8;
+</pre>
+</blockquote>
+
+'''You can see the option 'L' for each locked backups.'''
+
+<blockquote>
+<pre>
+RECM> modify backup/uid=000161e163690673db00,000161e16379288a0570 /lock 
+recm-inf: Backup UID '000161e163690673db00' changed.
+recm-inf: Backup UID '000161e16379288a0570' changed.
+
+RECM> list back /lock /verb 
+List backups of cluster 'CLU12' (CID=1)
+UID                    Date                 Type   Status       TL   Opts   Cnt        Size  Elaps(Sec) Tag
+---------------------- -------------------- ------ ------------ ---- ---- -----   ---------- ---------- -------------------------
+000161e163690673db00   2022-01-14 12:50:01  FULL   AVAILABLE    35   CI_L    14       159 MB        15s FULL_daily
+000161e16379288a0570   2022-01-14 12:50:17  WAL    AVAILABLE    35   C__L     5        64 MB         0s FULL_daily
+
+RECM>
+</pre>
+</blockquote>
+
+</blockquote>
+
+=Reuse a old backup=
+<blockquote>
+After restored files on the disk(NFS), you can register it into the DEPOSIT as follow:
+
+<blockquote>
+<pre>
+RECM> register files /dir="/media/backups" /verbose
+</pre>
+</blockquote>
+</blockquote>
