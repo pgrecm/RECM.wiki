@@ -135,3 +135,13 @@ __NOTOC__
 |Restore WAL files.
 |}
 
+== S ==
+{|
+{|-
+|[[statistic deposit]]
+|Display DEPOSIT statistics.  Display Used space of all clusters
+|}
+
+
+
+
