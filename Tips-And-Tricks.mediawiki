@@ -1,3 +1,5 @@
+[[Home]]<br>
+
 = Quick command typing =
 <blockquote>
 Each command can be recognised, with a minimum of 3 characters, for quick typing...
