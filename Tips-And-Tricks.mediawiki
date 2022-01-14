@@ -104,3 +104,33 @@ RECM> register files /dir="/media/backups" /verbose
 </pre>
 </blockquote>
 </blockquote>
+
+
+=See the Backup location=
+<blockquote>
+If you need to know where is stored  the backup, invoke the 'show backup' command as follow:
+
+<blockquote>
+<pre>
+RECM> show backup/uid=000161e1bd2d0a6485c0 
+Backup UID '000161e1bd2d0a6485c0'   Cluster 'CLU12' (CID=1)
+      Backup type..: WAL            Version.....: 12            Status:AVAILABLE
+      TimeLine(TL).: 35             Tag.........: 'WAL_cron1'
+      DateStyle(DS): (null)         TimeZone(TZ): '(null)'
+      Size.........: 16777216 Bytes (16 MB) in 1 piece(s)
+      Started......: 2022-01-14 19:13:01   Elapsed Time: 0s
+      Ended........: 2022-01-14 19:13:01 
+      Options: compressed(C)
+
+       id       Files       Size Piece
+      --- ---------- ---------- --------------------------------
+       1]          1      16 MB (16 KB) /Volumes/pg_backups/000161e1bd2d0a6485c0_1_WAL.recm  [99.90 %]
+          -------------------- ---------- 
+                   1      16 MB (16 KB) [99.90%]
+RECM>  
+</pre>
+</blockquote>
+</blockquote>
+
+
+
