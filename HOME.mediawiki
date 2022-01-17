@@ -18,6 +18,7 @@ RECM is a Backup and Recovery tool for PostgreSQL databases.
 * Compatible with PostgreSQL Version 12 minimum.
 
 == Documentation ==
+* [[Screen shot|Some screen shots]]
 * [[Command Line Arguments|Command Line Arguments]]
 * [[Command reference]]
 * [[Tips And Tricks]]
